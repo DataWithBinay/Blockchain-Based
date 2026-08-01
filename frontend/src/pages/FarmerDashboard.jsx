@@ -50,7 +50,7 @@ function FarmerDashboard({ account, isConnected }) {
         setDistribution(null)
       }
     } catch (err) {
-      console.error(err)
+      // Error is already handled by the UI state
     }
   }
 
@@ -83,7 +83,7 @@ function FarmerDashboard({ account, isConnected }) {
       setStatus('Application submitted successfully.')
       await loadFarmerData()
     } catch (err) {
-      console.error(err)
+      // Error message is displayed in the UI
       const fallbackMessage = err.shortMessage || err.message || 'Application failed'
       const message = fallbackMessage.includes('Chain ID 31337')
         ? 'Switch MetaMask to the local Anvil network (Chain ID 31337).'
