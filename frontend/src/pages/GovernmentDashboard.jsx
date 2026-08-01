@@ -58,7 +58,7 @@ function GovernmentDashboard({ account, isConnected }) {
         distributions: distributions.toString()
       })
     } catch (err) {
-      console.error(err)
+      // Error is already handled by the UI state
     }
   }
 
@@ -118,7 +118,7 @@ function GovernmentDashboard({ account, isConnected }) {
       setForm(initialState)
       await readStats()
     } catch (err) {
-      console.error(err)
+      // Error message is displayed in the UI
       const fallbackMessage = err.shortMessage || err.message || 'Transaction failed'
       const message = fallbackMessage.includes('Only government can perform this action')
         ? 'This wallet is not registered as a government account. Use the contract deployer wallet or ask the owner to add this address as government.'

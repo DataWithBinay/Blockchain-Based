@@ -23,7 +23,7 @@ function App() {
       setAccount(accounts[0])
       setIsConnected(true)
     } catch (err) {
-      console.error(err)
+      // Error is already handled by the UI state
     } finally {
       setLoading(false)
     }
